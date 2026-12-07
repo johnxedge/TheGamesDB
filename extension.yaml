@@ -1,0 +1,6 @@
+Id: 1f4de1c1-21d0-4867-b23d-d1be2d509db9
+Name: TheGamesDB Metadata
+Author: TuNombre
+Version: 1.0
+Module: TgdbMetadata.dll
+Type: MetadataProvider
